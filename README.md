@@ -94,7 +94,7 @@ I'm a third-year Computer Science student (AI concentration) at Northeastern Uni
 </pre>
 
 ## 📊 GitHub Stats
-[![Aaron's GitHub stats](https://github-stats-extended.vercel.app/api?username=aaronashby)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats Terminal](https://github-stats-terminal-style-five.vercel.app/api/stats?username=aaronashby&theme=gruvbox)](https://github.com/your-username)
 
 ## 📥 Connect with Me
 - Email: aaronashby2006@gmail.com
