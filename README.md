@@ -77,7 +77,7 @@ I'm a third-year Computer Science student (AI concentration) at Northeastern Uni
 │   client. Includes Stripe payments, AWS Cognito auth, AWS SES email, and
 │   Recharts-powered analytics, with the widget packaged to drop directly
 │   into the client's WordPress site.
-│   > React, NestJS, PostgreSQL
+│   > React, NestJS, PostgreSQL, Docker
 │
 ├── <a href="https://devpost.com/software/futurecoin"><b>FutureCoin (MIT Bitcoin Hackathon)</b></a>
 │   Dual-step auth combining Google OAuth and MetaMask wallet connection,
