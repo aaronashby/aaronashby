@@ -9,7 +9,7 @@ I'm a third-year Computer Science student (AI concentration) at Northeastern Uni
   "Backend": ["Node.js", "Next.js", "NestJS", "FastAPI", "Flask"],
   "Databases & Data Storage": ["PostgreSQL", "MySQL", "Redis", "Supabase"],
   "Data Science & Machine Learning": ["Pandas", "NumPy", "Scikit-learn"],
-  "Testing": ["JUnit", "Jest"],
+  "Testing": ["JUnit", "Jest", "Vitest"],
   "Cloud & DevOps": ["AWS", "GitHub Actions"],
   "Version Control": ["Git", "GitHub"],
   "Developer Tools & AI Assistants": ["VS Code", "IntelliJ IDEA", "Claude Code"]
@@ -50,7 +50,7 @@ I'm a third-year Computer Science student (AI concentration) at Northeastern Uni
       "location": "Boston, MA",
       "start": "Sep 2024",
       "end": "Present",
-      "stack": ["Stripe", "AWS Cognito", "AWS SES", "NestJS", "TypeORM", "PostgreSQL", "MUI"]
+      "stack": ["AWS", "PostgreSQL", "Docker", "React", ""]
     }
   ]
 }
@@ -97,5 +97,9 @@ I'm a third-year Computer Science student (AI concentration) at Northeastern Uni
 [![GitHub Stats Terminal](https://github-stats-terminal-style-five.vercel.app/api/stats?username=aaronashby&theme=gruvbox)](https://github.com/your-username)
 
 ## 📥 Connect with Me
-- Email: aaronashby2006@gmail.com
-- LinkedIn: https://www.linkedin.com/in/a-ashby/
+```json
+{
+  "email": "aaronashby2006@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/a-ashby/"
+}
+```
